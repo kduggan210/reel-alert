@@ -2,15 +2,23 @@
 
 Reel Alert is a website for finding theatrical re-releases and special screenings, and for learning which screens are actually worth the trip. Watching a movie in a full theater is hard to replace, and re-releases are easy to miss: exhibitors' home pages push the newest films, so an anniversary showing of a favorite can come and go unnoticed. Reel Alert collects those showings in one place and lets people report on how each theater's screens look and sound.
 
+![Reel Alert home page](docs/home.png)
+
 It was built as a final project for a web development course: a Node.js, Express and MySQL site with HTML, CSS and JavaScript on the front end.
 
 ## What it does
 
 **Screenings.** A shared list of special showings: the movie, theater, date, time, format (35mm, 70mm, IMAX Film, IMAX Digital, Dolby Cinema, Standard Digital) and event type (Re-release, Anniversary, New restoration, Extended cut, Special guest, Double feature). Everyone can read every screening. The list can be filtered by format and event type, and a **Near me** option shows only theaters within a chosen distance of the user's home ZIP, nearest first.
 
+![Screenings list](docs/screenings.png)
+
 **Format Reports.** Reviews of a specific screen at a specific theater, with picture and sound ratings from 1 to 5 and an optional comment. This is the "which screen is worth the drive" part of the site.
 
+![Format Reports](docs/reports.png)
+
 **Re-Release Radar.** A heads-up list of older films and special events coming back to US theaters in the next three months, with posters and return dates. Each card links to a web search for showtimes and to an Add a screening form that is already filled in with the title, date and event type. See [How the Re-Release Radar works](#how-the-re-release-radar-works).
+
+![Re-Release Radar](docs/radar.png)
 
 **Profile.** Users can change their username and e-mail, set a home ZIP and travel radius (used by Near me), change their password, or delete their account.
 
@@ -45,6 +53,7 @@ It was built as a final project for a web development course: a Node.js, Express
 | `schema.sql` | Creates the database and all tables; safe to re-run |
 | `seed.sql` | Optional sample data: a placeholder user, four sample theaters, five screenings and three reports |
 | `public/css/`, `public/js/` | Stylesheets, theme toggle and the delete-confirmation prompt |
+| `docs/` | Screenshots used in this README |
 | `.env.example` | The settings the server expects |
 
 ## Setup
